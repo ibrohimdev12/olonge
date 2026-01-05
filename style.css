@@ -1,0 +1,149 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+li {
+    list-style-type: none;
+}
+.header {
+    position: sticky;
+    top: 0;
+    background-color: rgb(234, 232, 232);
+}
+.container {
+    width: 1440px;
+    margin: 0 auto;
+}
+.nav__wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-right: 94px;
+    padding-left: 20px;
+}
+.nav__title {
+    width: 156px;
+}
+.nav__ul {
+    display: flex;
+    align-items: center;
+    gap: 94px;
+}
+.home {
+    color: #FA4A0C;
+}
+.bg-img {
+    background-image: url(./bg-img\ \(4\).png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 619px;
+}
+.food {
+    color: white;
+    padding-top: 30px;
+    padding-bottom: 70px;
+}
+.hero__btn {
+    background-color: #FA4A0C;
+    padding: 16px 45px;
+    border-radius: 30px;
+    border: none;
+    margin-right: 14px;
+    color: white;
+}
+.hero__button {
+    padding: 16px 45px;
+    border-radius: 30px;
+    border: 1px solid #FFFFFF;
+    background-color: unset;
+    color: white;
+}
+.wish {
+    padding-bottom: 50px;
+}
+.hero-img {
+    width: 500px;
+    position: relative;
+    left: 446px;
+}
+.hr {
+    color: #E4E4E4;
+    margin-top: 400px;
+    margin-bottom: 45px;
+}
+.account__wrapper {
+   display: flex; 
+   justify-content: center;
+}
+.information {
+    margin-top: 330px;
+    padding-right: 200px;
+}
+.text {
+    color: #FA4A0C;
+    padding-bottom: 15px;
+}
+.info {
+    color: #737373;
+    padding-bottom: 25px;
+}
+.explore__wrapper {
+    display: flex;
+    justify-content: center;
+}
+.head {
+    padding-bottom: 25px;
+}
+.special {
+    margin-top: 280px;
+}
+.payment__wrapper {
+    display: flex;
+    justify-content: center;
+}
+.bg__img {
+    background-image: url(./bg__img.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.load {
+    color: white;
+    padding-top: 190px;
+    padding-bottom: 260px;
+}
+.playstore {
+    padding: 15px 25px;
+    background-color: #FA4A0C;
+    border-radius: 10px;
+    border: none;
+}
+.app {
+    padding: 15px 27px;
+    background-color: unset;
+    border-radius: 10px;
+    border: 1px solid white;
+}
+.p {
+    padding-bottom: 25px;
+}
+.footer__wrapper {
+    display: flex;
+    align-items: center;
+}
+.popular {
+    margin-top: 35px;
+    margin-left: 300px;
+    gap: 20px;
+}
+.end {
+    color: #5C5C5C;
+    margin-left: 300px;
+    margin-top: 30px;
+}
